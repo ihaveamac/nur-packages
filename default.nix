@@ -71,7 +71,7 @@ rec {
   tex3ds = callPackage ./pkgs/tex3ds/package.nix { };
   vanilla = callPackage ./pkgs/vanilla/package.nix { };
   caesar = callPackage ./pkgs/caesar/package.nix { };
-  azahar-master = callPackage ./pkgs/azahar-master/package.nix { };
+  #azahar-master = callPackage ./pkgs/azahar-master/package.nix { };
   vacuumtube = callPackage ./pkgs/vacuumtube/package.nix { };
   rofs-extract = callPackage ./pkgs/rofs-extract/package.nix { };
   linux-devmgmt = qt6.callPackage ./pkgs/linux-devmgmt/package.nix { };
