@@ -42,14 +42,16 @@ NUR link: https://nur.nix-community.org/repos/ihaveamac/
 | [makerom-0.19.0](https://github.com/3DSGuy/Project_CTR) | makerom | make 3ds roms |
 | ~~[mediawiki-1.39.17](https://www.mediawiki.org/)~~ | ~~mediawiki\_1\_39~~ | ~~The collaborative editing software that runs Wikipedia~~ |
 | ~~[mediawiki-core-1.39.17](https://www.mediawiki.org/)~~ | ~~mediawiki\_1\_39\_core~~ | ~~The collaborative editing software that runs Wikipedia (without bundled extensions)~~ |
-| [mediawiki-1.43.12](https://www.mediawiki.org/) | mediawiki\_1\_43 | The collaborative editing software that runs Wikipedia |
-| [mediawiki-core-1.43.12](https://www.mediawiki.org/) | mediawiki\_1\_43\_core | The collaborative editing software that runs Wikipedia (without bundled extensions) |
+| [mediawiki-1.43.13](https://www.mediawiki.org/) | mediawiki\_1\_43 | The collaborative editing software that runs Wikipedia |
+| [mediawiki-core-1.43.13](https://www.mediawiki.org/) | mediawiki\_1\_43\_core | The collaborative editing software that runs Wikipedia (without bundled extensions) |
 | ~~[mediawiki-1.44.6](https://www.mediawiki.org/)~~ | ~~mediawiki\_1\_44~~ | ~~The collaborative editing software that runs Wikipedia~~ |
 | ~~[mediawiki-core-1.44.6](https://www.mediawiki.org/)~~ | ~~mediawiki\_1\_44\_core~~ | ~~The collaborative editing software that runs Wikipedia (without bundled extensions)~~ |
-| [mediawiki-1.45.7](https://www.mediawiki.org/) | mediawiki\_1\_45 | The collaborative editing software that runs Wikipedia |
-| [mediawiki-core-1.45.7](https://www.mediawiki.org/) | mediawiki\_1\_45\_core | The collaborative editing software that runs Wikipedia (without bundled extensions) |
-| [mediawiki-1.46.3](https://www.mediawiki.org/) | mediawiki\_1\_46 | The collaborative editing software that runs Wikipedia |
-| [mediawiki-core-1.46.3](https://www.mediawiki.org/) | mediawiki\_1\_46\_core | The collaborative editing software that runs Wikipedia (without bundled extensions) |
+| [mediawiki-1.45.8](https://www.mediawiki.org/) | mediawiki\_1\_45 | The collaborative editing software that runs Wikipedia |
+| [mediawiki-core-1.45.8](https://www.mediawiki.org/) | mediawiki\_1\_45\_core | The collaborative editing software that runs Wikipedia (without bundled extensions) |
+| [mediawiki-1.46.4](https://www.mediawiki.org/) | mediawiki\_1\_46 | The collaborative editing software that runs Wikipedia |
+| [mediawiki-core-1.46.4](https://www.mediawiki.org/) | mediawiki\_1\_46\_core | The collaborative editing software that runs Wikipedia (without bundled extensions) |
+| [mediawiki-1.47.0](https://www.mediawiki.org/) | mediawiki\_1\_47 | The collaborative editing software that runs Wikipedia |
+| [mediawiki-core-1.47.0](https://www.mediawiki.org/) | mediawiki\_1\_47\_core | The collaborative editing software that runs Wikipedia (without bundled extensions) |
 | [mrpack-install-0.21.0-beta-unstable-2026-03-11](https://github.com/nothub/mrpack-install) | mrpack-install | Modrinth Modpack server deployment |
 | [noods-release-unstable-2026-08-09](https://github.com/Hydr8gon/NooDS) | noods | A (hopefully!) speedy DS emulator |
 | [notepad++-8.9.8](https://notepad-plus-plus.org) | notepad-plus-plus | Source code editor for Windows (Wine wrapper) |
