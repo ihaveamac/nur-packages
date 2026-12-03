@@ -78,19 +78,19 @@ stdenvNoCC.mkDerivation rec {
     # is this stable? it works for at least 6.5.7
     7z x $src/WinSCP.exe
     for f in 256 128 64 60 48 42 40 32 24 20 16; do
-      mkdir -p $out/share/icons/hicolor/''${f}x''${f}
+      mkdir -p $out/share/icons/hicolor/''${f}x''${f}/apps
     done
-    cp .rsrc/1033/ICON/1 $out/share/icons/hicolor/256x256/winscp.png
-    magick .rsrc/1033/ICON/2.ico  $out/share/icons/hicolor/128x128/winscp.png
-    magick .rsrc/1033/ICON/3.ico  $out/share/icons/hicolor/64x64/winscp.png
-    magick .rsrc/1033/ICON/4.ico  $out/share/icons/hicolor/60x60/winscp.png
-    magick .rsrc/1033/ICON/5.ico  $out/share/icons/hicolor/48x48/winscp.png
-    magick .rsrc/1033/ICON/6.ico  $out/share/icons/hicolor/42x42/winscp.png
-    magick .rsrc/1033/ICON/7.ico  $out/share/icons/hicolor/40x40/winscp.png
-    magick .rsrc/1033/ICON/8.ico  $out/share/icons/hicolor/32x32/winscp.png
-    magick .rsrc/1033/ICON/9.ico  $out/share/icons/hicolor/24x24/winscp.png
-    magick .rsrc/1033/ICON/10.ico $out/share/icons/hicolor/20x20/winscp.png
-    magick .rsrc/1033/ICON/11.ico $out/share/icons/hicolor/16x16/winscp.png
+    cp .rsrc/1033/ICON/1 $out/share/icons/hicolor/256x256/apps/winscp.png
+    magick .rsrc/1033/ICON/2.ico  $out/share/icons/hicolor/128x128/apps/winscp.png
+    magick .rsrc/1033/ICON/3.ico  $out/share/icons/hicolor/64x64/apps/winscp.png
+    magick .rsrc/1033/ICON/4.ico  $out/share/icons/hicolor/60x60/apps/winscp.png
+    magick .rsrc/1033/ICON/5.ico  $out/share/icons/hicolor/48x48/apps/winscp.png
+    magick .rsrc/1033/ICON/6.ico  $out/share/icons/hicolor/42x42/apps/winscp.png
+    magick .rsrc/1033/ICON/7.ico  $out/share/icons/hicolor/40x40/apps/winscp.png
+    magick .rsrc/1033/ICON/8.ico  $out/share/icons/hicolor/32x32/apps/winscp.png
+    magick .rsrc/1033/ICON/9.ico  $out/share/icons/hicolor/24x24/apps/winscp.png
+    magick .rsrc/1033/ICON/10.ico $out/share/icons/hicolor/20x20/apps/winscp.png
+    magick .rsrc/1033/ICON/11.ico $out/share/icons/hicolor/16x16/apps/winscp.png
 
     makeWrapper ${winePackages.stable}/bin/wine $out/bin/winscp \
       --set WINEDEBUG "-all" \

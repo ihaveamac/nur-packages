@@ -45,14 +45,14 @@ stdenvNoCC.mkDerivation rec {
 
     7z x $src/notepad++.exe
     for f in 256 128 64 48 32 16; do
-      mkdir -p $out/share/icons/hicolor/''${f}x''${f}
+      mkdir -p $out/share/icons/hicolor/''${f}x''${f}/apps
     done
-    cp .rsrc/ICON/4 $out/share/icons/hicolor/256x256/notepad++.png
-    magick .rsrc/ICON/5.ico $out/share/icons/hicolor/128x128/notepad++.png
-    magick .rsrc/ICON/6.ico $out/share/icons/hicolor/64x64/notepad++.png
-    magick .rsrc/ICON/7.ico $out/share/icons/hicolor/48x48/notepad++.png
-    magick .rsrc/ICON/8.ico $out/share/icons/hicolor/32x32/notepad++.png
-    magick .rsrc/ICON/9.ico $out/share/icons/hicolor/16x16/notepad++.png
+    cp .rsrc/ICON/4 $out/share/icons/hicolor/256x256/apps/notepad++.png
+    magick .rsrc/ICON/5.ico $out/share/icons/hicolor/128x128/apps/notepad++.png
+    magick .rsrc/ICON/6.ico $out/share/icons/hicolor/64x64/apps/notepad++.png
+    magick .rsrc/ICON/7.ico $out/share/icons/hicolor/48x48/apps/notepad++.png
+    magick .rsrc/ICON/8.ico $out/share/icons/hicolor/32x32/apps/notepad++.png
+    magick .rsrc/ICON/9.ico $out/share/icons/hicolor/16x16/apps/notepad++.png
 
     # can't rely purely on $src due to needing to delete doLocalConf.xml
     cp -r $src/* $out/share/notepad++
