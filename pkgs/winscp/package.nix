@@ -57,11 +57,11 @@ let
 in
 stdenvNoCC.mkDerivation rec {
   pname = "winscp";
-  version = "6.5.7";
+  version = "6.7.1";
 
   src = fetchzip {
-    url = "https://winscp.net/download/WinSCP-6.5.7-Portable.zip/download";
-    hash = "sha256-IAr/5FWdC+q8LpIsj5WeSPgslYQRFkpz4NlxdsMW1jw=";
+    url = "https://winscp.net/download/WinSCP-${version}-Portable.zip/download";
+    hash = "sha256-srhaWkx0Yta+4IkwtYre1IEK7OpBBQDfwzMSFLbQTeo=";
     extension = "zip";
     stripRoot = false;
   };

@@ -26,11 +26,11 @@ let
 in
 stdenvNoCC.mkDerivation rec {
   pname = "notepad++";
-  version = "8.9.8";
+  version = "8.9.9.1";
 
   src = fetchzip {
     url = "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v${version}/npp.${version}.portable.x64.zip";
-    hash = "sha256-PJXciUI7sMAWLwRlS4O9b5ULZlxGukuyB0REltXEkDc=";
+    hash = "sha256-dSdZHbW9UEVZcZRxser6Ke+obbcVdU0tDxGAnHot7LU=";
     stripRoot = false;
   };
 
