@@ -8,13 +8,13 @@
 
 buildDotnetModule rec {
   pname = "wheelwizard";
-  version = "2.6.4";
+  version = "2.6.5";
 
   src = fetchFromGitHub {
     owner = "TeamWheelWizard";
     repo = "WheelWizard";
     tag = "v${version}";
-    hash = "sha256-4jd+SJ4WL//Gqlg+HJOlrMaf/grsG9I5CjI40GxJ8Hw=";
+    hash = "sha256-6/Wr8Z01dW3rRPO4TXHgUEgeK3c7rJymKgmaYKRsIhw=";
   };
 
   projectFile = "WheelWizard/WheelWizard.csproj";

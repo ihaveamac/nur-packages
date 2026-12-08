@@ -41,13 +41,13 @@ let
 in
 stdenv.mkDerivation rec {
   pname = "vanilla";
-  version = "continuous-unstable-2026-11-30";
+  version = "continuous-unstable-2026-12-05";
 
   src = fetchFromGitHub {
     owner = "vanilla-wiiu";
     repo = pname;
-    rev = "dd448ec4b85a97e055b8ede3c5df799dd5ce9f0f";
-    hash = "sha256-vyARuyUPwxWXisQYqEXWlyLtpPLJgdKQFBGTCdyxM5c=";
+    rev = "0e68e27615c030ad2bcb82f695f24b101dcb51c9";
+    hash = "sha256-HfGmeSkUq6v8mfgOAf4cSOA4siM/weGnveJMpYggJtA=";
   };
 
   passthru = { inherit hostap; };

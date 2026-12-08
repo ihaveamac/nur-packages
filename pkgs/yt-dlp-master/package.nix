@@ -5,13 +5,13 @@
 
 yt-dlp.overrideAttrs (
   final: prev: {
-    version = "2026.11.23-unstable-2026-12-02";
+    version = "2026.12.06-unstable-2026-12-08";
 
     src = fetchFromGitHub {
       owner = "yt-dlp";
       repo = "yt-dlp";
-      rev = "f1e037e988d331c9f8cef2c895d53cec542063df";
-      hash = "sha256-3gAtIpXWpiYxymM3M53thpjr1XKOz5BRZnA+dsOBHWo=";
+      rev = "65bef5dc8cfe1776c4d79da35e439dbdbb13a708";
+      hash = "sha256-ZOAyN7z1v6EW56NV/qMcLH/Q173KqhjfNfhdqndHeZk=";
     };
 
     meta = prev.meta // {
