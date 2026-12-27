@@ -4,6 +4,7 @@
   stdenv,
   lib,
   fetchFromGitHub,
+  makeWrapper,
   cmake,
   pkg-config,
   git,
@@ -23,6 +24,8 @@
   polkit,
   libGL,
   libdrm,
+  host-spawn,
+  writeScript,
 }:
 let
   hostap = fetchFromGitHub {
@@ -38,6 +41,9 @@ let
       src = hostap;
     };
   };
+  polkit-bwrap-workaround = writeScript "polkit-bwrap-workaround" ''
+    ${host-spawn}/bin/host-spawn /run/wrappers/bin/pkexec "$@"
+  '';
 in
 stdenv.mkDerivation rec {
   pname = "vanilla";
@@ -56,6 +62,7 @@ stdenv.mkDerivation rec {
     cmake
     pkg-config
     git
+    makeWrapper
   ];
 
   buildInputs = [
@@ -91,6 +98,11 @@ stdenv.mkDerivation rec {
     cp ${./com.mattkc.vanilla.rules} $polkit/share/polkit-1/rules.d/com.mattkc.vanilla.rules
     substituteInPlace $polkit/share/polkit-1/actions/com.mattkc.vanilla.policy \
       --replace-fail VANILLA_PIPE_PATH $out/bin/vanilla-pipe
+
+    mkdir $out/share/vanilla/polkit-host-spawn-wrapper
+    ln -s ${host-spawn}/bin/host-spawn $out/share/vanilla/polkit-host-spawn-wrapper/pkexec
+    #ln -s ${polkit-bwrap-workaround} $out/share/vanilla/polkit-host-spawn-wrapper/pkexec
+    wrapProgram $out/bin/vanilla --prefix PATH : $out/share/vanilla/polkit-host-spawn-wrapper
   '';
 
   outputs = [
