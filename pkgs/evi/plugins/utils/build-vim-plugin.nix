@@ -26,7 +26,7 @@
       drv = stdenv.mkDerivation (
         attrs
         // {
-          name = lib.warnIf (attrs ? vimprefix) "The 'vimprefix' is now hardcoded in toVimPlugin" name;
+          name = lib.warnIf (attrs ? vimprefix) "The 'vimprefix' is now hardcoded in toEviPlugin" name;
 
           __structuredAttrs = true;
           inherit
@@ -55,6 +55,6 @@
         }
       );
     in
-    toVimPlugin drv;
+    toEviPlugin drv;
 
 }
