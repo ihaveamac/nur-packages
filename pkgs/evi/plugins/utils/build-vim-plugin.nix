@@ -2,13 +2,13 @@
   lib,
   stdenv,
   rtpPath,
-  toVimPlugin,
+  toEviPlugin,
 }:
 
 {
   addRtp = drv: lib.warn "`addRtp` is deprecated, does nothing." drv;
 
-  buildVimPlugin =
+  buildEviPlugin =
     {
       name ? "${attrs.pname}-${attrs.version}",
       src,
